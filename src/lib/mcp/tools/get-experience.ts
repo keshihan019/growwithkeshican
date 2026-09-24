@@ -12,18 +12,9 @@ export default defineTool({
         type: "text",
         text: JSON.stringify([
           {
-            role: "UNV - Tech Content Development Specialist",
-            company: "UNICEF Sri Lanka",
-            employmentType: "Contract",
-            period: "Jul 2026 – Present · 3 mos",
-            location: "Sri Lanka · On-site",
-            description:
-              "Supporting UNICEF Sri Lanka's digital education initiatives, including the Accessible Digital Textbooks (ADT) project with the Ministry of Education.",
-          },
-          {
             role: "Social Media Analyst",
             company: "Qubitz",
-            period: "Feb 2025 – Jun 2026",
+            period: "Feb 2025 – Present",
             description:
               "Analyze social media performance and generate data-driven insights to optimize engagement and campaign effectiveness. Manage brand presence by developing strategic content, tracking trends, and improving overall digital growth.",
           },
