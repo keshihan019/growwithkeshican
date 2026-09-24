@@ -2,11 +2,12 @@ import { ScrollReveal } from "./ScrollReveal";
 
 const experiences = [
   {
-    role: "UNV – Tech Content Development Specialist",
-    company: "UNICEF Sri Lanka",
-    period: "Jul 2026 – Present",
+    role: "UNV - Tech Content Development Specialist",
+    company: "UNICEF Sri Lanka · Contract",
+    period: "Jul 2026 – Present · 3 mos",
+    location: "Sri Lanka · On-site",
     description:
-      "Supporting UNICEF Sri Lanka's digital education initiatives, including the Accessible Digital Textbooks (ADT) project with the Ministry of Education. Contribute to digital content development, accessibility-focused learning resources, quality assurance, and technical documentation to advance inclusive learning for diverse learners, including children with disabilities.",
+      "Supporting UNICEF Sri Lanka's digital education initiatives, including the Accessible Digital Textbooks (ADT) project with the Ministry of Education.",
   },
   {
     role: "Social Media Analyst",
@@ -66,6 +67,9 @@ export const ExperienceSection = () => {
                     <span className="badge-skill text-xs">{exp.period}</span>
                   </div>
                   <p className="text-primary font-medium text-sm mb-3">{exp.company}</p>
+                  {"location" in exp && (
+                    <p className="text-sm text-muted-foreground mb-3">{exp.location}</p>
+                  )}
                   <p className="text-muted-foreground leading-relaxed flex-1">{exp.description}</p>
                 </div>
               </div>
